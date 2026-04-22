@@ -1,0 +1,39 @@
+#container{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+#btnRoll{
+    background-color: rgb(103, 190, 248);
+    padding: 10px, 15px;
+    color: #FFFF;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+
+}
+
+#btnRoll:hover{
+    background-color: rgb(31, 159, 245);
+    cursor: pointer;
+}
+
+#btnRoll:active{
+    background-color: rgba(31, 159, 245, 0.384);
+}
+
+#input{
+    font-size: 2rem;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#diceResult{
+    margin: 25px;
+    font-weight: bold;
+}
+
+#diceImages img{
+    width: 150px;
+}
